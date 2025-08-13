@@ -59,9 +59,9 @@ const sendEmail = async (data) => {
 
 // Controller to handle email sending
 exports.sendAlert = async (req, res) => {
-  const { email, subject, body, html, phone } = req.body;
+  const { email, subject, html } = req.body;
 
-  if (!email || !subject || !body || !phone) {
+  if (!email || !subject || !html) {
     return res.status(400).send("Missing required fields: email, subject, phone or body.");
   }
 
